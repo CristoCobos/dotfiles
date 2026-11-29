@@ -1,0 +1,113 @@
+
+/* =========================================================
+   CYBERPUNK - SOLARPUNK NEON
+   Rofi 2.0
+   ========================================================= */
+
+* {
+    /* Palette */
+    background:     #090714;
+    background-alt: #171027;
+    foreground:     #F4F0FF;
+
+    purple:         #8B35FF;
+    pink:           #FF35C5;
+    cyan:           #00E5FF;
+    green:          #39FF88;
+    lime:           #B7FF00;
+
+    muted:          #A99BCB;
+
+    /* General */
+    font: "sans-serif 12";
+    text-color: @foreground;
+    background-color: transparent;
+    border-color: @purple;
+    spacing: 8px;
+}
+
+window {
+    width: 600px;
+    border: 2px;
+    border-radius: 16px;
+    border-color: @purple;
+    background-color: @background;
+    padding: 24px;
+}
+
+mainbox {
+    background-color: transparent;
+    spacing: 16px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @background-alt;
+    border: 1px;
+    border-color: @cyan;
+    border-radius: 10px;
+    padding: 12px;
+    spacing: 10px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @pink;
+}
+
+entry {
+    text-color: @foreground;
+    placeholder: "Search applications...";
+    placeholder-color: @muted;
+}
+
+listview {
+    background-color: transparent;
+    columns: 1;
+    lines: 6;
+    fixed-height: false;
+    spacing: 6px;
+    scrollbar: false;
+}
+
+element {
+    background-color: @background-alt;
+    text-color: @foreground;
+    border-radius: 8px;
+    padding: 10px;
+    spacing: 10px;
+}
+
+element normal.normal {
+    background-color: @background-alt;
+    text-color: @foreground;
+}
+
+element selected.normal {
+    background-color: #302044;
+    text-color: @cyan;
+    border: 1px;
+    border-color: @pink;
+}
+
+element-icon {
+    size: 28px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+message {
+    background-color: @background-alt;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+textbox {
+    text-color: @green;
+    background-color: transparent;
+}

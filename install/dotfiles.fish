@@ -11,6 +11,7 @@ set -l CONFIGS \
     hypr \
     waybar \
     swaync \
+    rofi \
     fish/config.fish \
     fastfetch/config.jsonc \
     starship.toml \
@@ -70,6 +71,10 @@ function get_config_paths
         case swaync
             set -g CONFIG_SOURCE "$dotfiles_dir/config/swaync"
             set -g CONFIG_TARGET "$HOME/.config/swaync"
+
+        case rofi
+            set -g CONFIG_SOURCE "$dotfiles_dir/config/rofi"
+            set -g CONFIG_TARGET "$HOME/.config/rofi"
     end
 end
 

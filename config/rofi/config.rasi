@@ -1,0 +1,16 @@
+/* Cyberpunk-Solarpunk Rofi Configuration */
+
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    icon-theme: "Qogir-Dark";
+    display-drun: "󰀻  APPS";
+    display-run: "󰆍  RUN";
+    display-window: "󰖯  WINDOWS";
+    drun-display-format: "{name}";
+    font: "sans-serif 12";
+    sidebar-mode: false;
+}
+
+/* Load custom theme */
+@theme "cyberpunk-neon"
